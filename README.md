@@ -30,3 +30,14 @@ It focuses on improving my understanding of Flexbox and CSS Grid for layout desi
 - Styling list items as interactive buttons
 - Improving hover and active effects
 
+## Links
+- 🔗 Live Demo
+
+https://social-media-profile-card-frontend.netlify.app/
+
+- 📂 Repository URL
+
+https://github.com/subikshakannan3-sketch/social-media-profile-card
+
+## Author
+- Frontend Mentor - @subikshakannan3-sketch
